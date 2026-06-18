@@ -1,12 +1,9 @@
-# 🏙️ Mumbai Public Grievance Trend Analyzer
+# Mumbai Public Grievance Trend Analyzer
 
 An interactive data analytics dashboard analyzing civic complaint patterns across Mumbai's 23 BMC wards (2022–2024). Built as a portfolio project connecting data analytics with urban governance insights.
 
-> **Context:** This project extends the analytical thinking behind [Civic Pulse](https://github.com/), a full-stack AI-powered grievance management platform I built and pitched at HackGenX 26' as team lead. Where Civic Pulse is the product — this is the data analysis layer.
 
----
-
-## 📊 What it analyzes
+## What it analyzes
 
 - **Volume trends** — monthly complaint patterns, monsoon spikes, YoY growth
 - **Category breakdown** — which complaint types dominate (Roads, Water, Garbage, etc.)
@@ -17,17 +14,17 @@ An interactive data analytics dashboard analyzing civic complaint patterns acros
 
 ---
 
-## 💡 Key findings
+## Key findings
 
-- **Roads & Potholes** account for ~22% of all complaints and have among the lowest resolution rates — pointing to structural resource constraints at ward level
+- **Roads & Potholes** account for ~22% of all complaints and have among the lowest resolution rates 
 - **Encroachment and Building Complaints** take 45–60 days on average to resolve, 10x slower than Tree / Garbage complaints
-- **Monsoon months (June–September)** generate significantly higher complaint volumes, especially in Drainage & Flooding — predictable but consistently under-prepared
+- **Monsoon months (June–September)** generate significantly higher complaint volumes, especially in Drainage & Flooding
 - **Mobile App** is the dominant filing channel at ~35%, suggesting digital-first citizens — but Ward Office remains relevant at ~12% for offline-access populations
-- **15% of complaints are repeat filings** — indicating unresolved issues being re-submitted, a key signal for SLA failure
+- **15% of complaints are repeat filings** re
 
 ---
 
-## 🛠️ Tech stack
+##  Tech stack
 
 | Layer | Tools |
 |---|---|
@@ -38,7 +35,7 @@ An interactive data analytics dashboard analyzing civic complaint patterns acros
 
 ---
 
-## 🚀 How to run
+## How to run
 
 ```bash
 # 1. Clone the repo
@@ -53,25 +50,8 @@ python data/generate_data.py
 
 # 4. Launch the dashboard
 streamlit run dashboard.py
-```
 
-The dashboard opens at `http://localhost:8501` in your browser.
 
----
-
-## 📁 Project structure
-
-```
-grievance_analyzer/
-├── dashboard.py          # Streamlit dashboard (main file)
-├── data/
-│   ├── generate_data.py  # Dataset generator
-│   └── grievances.csv    # Generated dataset (3,000 records)
-├── requirements.txt
-└── README.md
-```
-
----
 
 ## 📌 Data note
 
@@ -79,8 +59,6 @@ The dataset is synthetically generated based on publicly documented BMC complain
 
 ---
 
-## 👩‍💻 Author
+## Author
 
-**Ananya Sinha** — IT student at Terna Engineering College, University of Mumbai.  
-Interests: data analytics, product management, civic tech.  
-[LinkedIn](https://linkedin.com/in/ananya-sinha-19138934a)
+**Ananya Sinha*
